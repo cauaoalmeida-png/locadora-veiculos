@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locadora Seis Irmãos | Gestão de locadora</title>
+  <link rel="stylesheet" href="/locadora-frontend.css">
+</head>
+<body>
+  <section id="loginScreen" class="login-screen">
+    <div class="login-story"><div class="eyebrow">Locadora Seis Irmãos · Operação</div><h1>Mais estrada.<br>Menos atrito.</h1><p>Um painel direto para acompanhar frota, clientes e locações em um só lugar.</p></div>
+    <form id="loginForm" class="login-card"><h2>Entrar no painel</h2><p class="muted">Use suas credenciais de operador ou administrador.</p><label>E-mail<input name="email" type="email" value="admin@locadora.local" required></label><label>Senha<input name="password" type="password" value="123456" required></label><div class="form-actions"><button class="button" type="submit">Acessar painel</button></div></form>
+  </section>
+  <div id="app" class="app hidden">
+    <aside><div class="brand">Locadora <span>Seis Irmãos</span></div><nav class="nav"><button data-view="dashboard" class="active">Visão geral</button><button data-view="clients">Clientes</button><button data-view="vehicles">Frota</button><button data-view="rentals">Locações</button></nav><div class="user-box"><div id="userName">Sessão ativa</div><button id="logoutButton" class="button secondary small" style="margin-top:12px">Sair</button></div></aside>
+    <main><div class="topbar"><div><div class="eyebrow">Painel operacional</div><h1 id="pageTitle">Visão geral</h1></div><button id="refreshButton" class="button secondary">Atualizar dados</button></div><section id="view" class="content-view"></section></main>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="/locadora-frontend.js"></script>
+</body>
+</html>
